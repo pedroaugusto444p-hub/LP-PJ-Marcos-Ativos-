@@ -1,0 +1,6 @@
+{
+  "name": "Barbeiro Também é Vendedor",
+  "description": "Arquitetura gamificada de plataforma de ensino (Netflix-style) que ensina corte de cabelo do básico ao intermediário e vendas de alto impacto para barbeiros.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
